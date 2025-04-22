@@ -53,3 +53,9 @@ Yes, it also works for images (only in the edit mode)! (It's downloaded and impo
 This feature makes it really simple and fast to get some information from the Internet and build or improve your Anki's collection.  
 
 > This feature works only using the embedded web browser. If you use the system browser, it's not possible to get data automatically
+
+## More
+
+Check out other functions, in the page
+
+[Additional functions](Additional-functions)
