@@ -21,8 +21,6 @@ There are 2 **shortcuts** available, which are customizable:
 It's possible to automatically remove/strip some words from the text to be searched. 
 These words are specified on **Filter following words** (separated by spaces).  
 
-> From version 3.0
-
 ![Config View](https://github.com/ssricardo/anki-web-browser/blob/master/doc/anki-webb-config.png)
 
 **Initial size**: Define the browser window size, when opened for the first time in the session (*From 4.0*)
